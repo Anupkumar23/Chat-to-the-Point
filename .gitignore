@@ -1,0 +1,20 @@
+# Python / env
+__pycache__/
+*.pyc
+
+# Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Models / checkpoints (do NOT commit large models)
+result/
+saved_summary_model/
+**/checkpoint-*/
+*.safetensors
+*.pt
+*.pth
+model.safetensors
+
+# Editor / OS
+.vscode/
+notes/
